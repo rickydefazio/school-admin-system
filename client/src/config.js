@@ -1,3 +1,5 @@
-export default {
+const config = {
   apiBaseUrl: '/api',
 };
+
+export default config;
