@@ -1,6 +1,6 @@
 import React, {Component} from 'react';
 import { Link } from 'react-router-dom';
-const ReactMarkdown = require('react-markdown')
+import ReactMarkdown from 'react-markdown';
 
 
 class CourseDetail extends Component {
@@ -87,7 +87,7 @@ class CourseDetail extends Component {
               <p>By {`${userData.firstName} ${userData.lastName}`}</p>
             </div>
             <div className="course--description">
-              <ReactMarkdown source={courseData.description} />
+              <ReactMarkdown>{courseData.description}</ReactMarkdown>
             </div>
           </div>
           <div className="grid-25 grid-right">
@@ -99,7 +99,7 @@ class CourseDetail extends Component {
                 </li>
                 <li className="course--stats--list--item">
                   <h4>Materials Needed</h4>
-                    <ReactMarkdown source={courseData.materialsNeeded} />
+                    <ReactMarkdown>{courseData.materialsNeeded}</ReactMarkdown>
                 </li>
               </ul>
             </div>
