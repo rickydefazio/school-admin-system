@@ -6,7 +6,7 @@ import { Consumer } from './Context';
   This component will either allow the user to continue to the specified private component, 
   or redirect them to the sign in page if they are not logged in.
 */
-export default ({ component: Component, ...rest }) => {
+const PrivateRoute = ({ component: Component, ...rest }) => {
   return (
     <Consumer>
       { context => (
@@ -26,3 +26,5 @@ export default ({ component: Component, ...rest }) => {
     </Consumer>
   );
 };
+
+export default PrivateRoute;

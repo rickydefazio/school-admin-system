@@ -7,7 +7,7 @@ const Context = React.createContext();
 export class Provider extends Component {
   
   state = {
-    authenticatedUser: Cookies.getJSON('authenticatedUser') || null
+    authenticatedUser: JSON.parse(Cookies.get('authenticatedUser') || 'null')
   }
   
   constructor() {
